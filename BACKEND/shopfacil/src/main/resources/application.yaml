@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: shopfacil
+
+  datasource:
+      url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/apipix}
+      username: ${DATABASE_USERNAME:postgres}
+      password: ${DATABASE_PASSWORD:postgres}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+      properties:
+        hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+# Configurações da aplicação
+app:
+  shopfacil:
+     pix-bradesco:
+        merchant-id: "000000122"
+        autorization-token: MDAwMDAwMTIyOjZ4Yk9mV2Nha1VYdTJUWkVIZFJ1OXFMbnZrRkJWUU1zRzVMdk83dVN4VVU=
+        formato: 3
+        url-api: https://homolog.meiosdepagamentobradesco.com.br/apipix
+        expiracao: 3600
+        meio-pagamento: 1200
